@@ -3,6 +3,8 @@
 > **Note:** This is a Korean translation of [anthropics/prompt-eng-interactive-tutorial](https://github.com/anthropics/prompt-eng-interactive-tutorial).
 >
 > **참고:** 이 저장소는 [anthropics/prompt-eng-interactive-tutorial](https://github.com/anthropics/prompt-eng-interactive-tutorial)의 한국어 번역본입니다.
+> 한국어 소스는 kor 폴더 참고바랍니다
+
 
 ## 강좌 소개 및 목표
 
@@ -17,6 +19,8 @@
 ## 강좌 구조 및 내용
 
 이 강좌는 직접 프롬프트를 작성하고 문제를 해결할 수 있는 많은 연습 기회를 제공하도록 구성되었습니다. 강좌는 **9개의 챕터와 accompanying 연습문제**, 그리고 더 많은 고급 방법을 다루는 부록으로 구성되어 있습니다. **챕터 순서대로 진행**하는 것을 권장합니다.
+
+
 
 **각 레슨 하단에는 "예제 놀이터" 영역**이 있어 레슨의 예제를 자유롭게 실험하고 프롬프트를 변경했을 때 Claude의 응답이 어떻게 달라지는지 직접 확인할 수 있습니다. 또한 [정답 키](https://docs.google.com/spreadsheets/d/1jIxjzUWG-6xBVIa2ay6yDpLyeuOh_hR_ZB75a47KX_E/edit?usp=sharing)도 제공됩니다.
 

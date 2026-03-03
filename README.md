@@ -1,58 +1,62 @@
-# Welcome to Anthropic's Prompt Engineering Interactive Tutorial
+# Anthropic 프롬프트 엔지니어링 인터랙티브 튜토리얼에 오신 것을 환영합니다
 
-## Course introduction and goals
+> **Note:** This is a Korean translation of [anthropics/prompt-eng-interactive-tutorial](https://github.com/anthropics/prompt-eng-interactive-tutorial).
+>
+> **참고:** 이 저장소는 [anthropics/prompt-eng-interactive-tutorial](https://github.com/anthropics/prompt-eng-interactive-tutorial)의 한국어 번역본입니다.
 
-This course is intended to provide you with a comprehensive step-by-step understanding of how to engineer optimal prompts within Claude.
+## 강좌 소개 및 목표
 
-**After completing this course, you will be able to**:
-- Master the basic structure of a good prompt 
-- Recognize common failure modes and learn the '80/20' techniques to address them
-- Understand Claude's strengths and weaknesses
-- Build strong prompts from scratch for common use cases
+이 강좌는 Claude 내에서 최적의 프롬프트를 작성하는 방법을 단계별로 포괄적으로 이해할 수 있도록 구성되었습니다.
 
-## Course structure and content
+**이 강좌를 완료하면 다음을 할 수 있습니다**:
+- 좋은 프롬프트의 기본 구조 마스터하기
+- 일반적인 실패 모드를 인식하고 이를 해결하기 위한 '80/20' 기법 배우기
+- Claude의 장단점 이해하기
+- 일반적인 사용 사례에 대해 처음부터 강력한 프롬프트 작성하기
 
-This course is structured to allow you many chances to practice writing and troubleshooting prompts yourself. The course is broken up into **9 chapters with accompanying exercises**, as well as an appendix of even more advanced methods. It is intended for you to **work through the course in chapter order**. 
+## 강좌 구조 및 내용
 
-**Each lesson has an "Example Playground" area** at the bottom where you are free to experiment with the examples in the lesson and see for yourself how changing prompts can change Claude's responses. There is also an [answer key](https://docs.google.com/spreadsheets/d/1jIxjzUWG-6xBVIa2ay6yDpLyeuOh_hR_ZB75a47KX_E/edit?usp=sharing).
+이 강좌는 직접 프롬프트를 작성하고 문제를 해결할 수 있는 많은 연습 기회를 제공하도록 구성되었습니다. 강좌는 **9개의 챕터와 accompanying 연습문제**, 그리고 더 많은 고급 방법을 다루는 부록으로 구성되어 있습니다. **챕터 순서대로 진행**하는 것을 권장합니다.
 
-Note: This tutorial uses our smallest, fastest, and cheapest model, Claude 3 Haiku. Anthropic has [two other models](https://docs.anthropic.com/claude/docs/models-overview), Claude 3 Sonnet and Claude 3 Opus, which are more intelligent than Haiku, with Opus being the most intelligent.
+**각 레슨 하단에는 "예제 놀이터" 영역**이 있어 레슨의 예제를 자유롭게 실험하고 프롬프트를 변경했을 때 Claude의 응답이 어떻게 달라지는지 직접 확인할 수 있습니다. 또한 [정답 키](https://docs.google.com/spreadsheets/d/1jIxjzUWG-6xBVIa2ay6yDpLyeuOh_hR_ZB75a47KX_E/edit?usp=sharing)도 제공됩니다.
 
-*This tutorial also exists on [Google Sheets using Anthropic's Claude for Sheets extension](https://docs.google.com/spreadsheets/d/19jzLgRruG9kjUQNKtCg1ZjdD6l6weA6qRXG5zLIAhC8/edit?usp=sharing). We recommend using that version as it is more user friendly.*
+참고: 이 튜토리얼은 가장 작고 빠르며 저렴한 모델인 Claude 3 Haiku를 사용합니다. Anthropic은 Claude 3 Sonnet과 Claude 3 Opus라는 [두 개의 다른 모델](https://docs.anthropic.com/claude/docs/models-overview)을 보유하고 있으며, 이들은 Haiku보다 더 지능적이며, Opus가 가장 지능적입니다.
 
-When you are ready to begin, go to `01_Basic Prompt Structure` to proceed.
+*이 튜토리얼은 Anthropic의 Claude for Sheets 확장을 사용하여 [Google Sheets 버전](https://docs.google.com/spreadsheets/d/19jzLgRruG9kjUQNKtCg1ZjdD6l6weA6qRXG5zLIAhC8/edit?usp=sharing)으로도 제공됩니다. 더 사용자 친화적인 해당 버전을 사용하는 것을 권장합니다.*
 
-## Table of Contents
+준비가 되면 `01_Basic Prompt Structure`로 이동하여 계속 진행하세요.
 
-Each chapter consists of a lesson and a set of exercises.
+## 목차
 
-### Beginner
-- **Chapter 1:** Basic Prompt Structure
+각 챕터는 레슨과 연습문제 세트로 구성되어 있습니다.
 
-- **Chapter 2:** Being Clear and Direct  
+### 초급
+- **챕터 1:** 기본 프롬프트 구조
 
-- **Chapter 3:** Assigning Roles
+- **챕터 2:** 명확하고 직접적으로
 
-### Intermediate 
-- **Chapter 4:** Separating Data from Instructions
+- **챕터 3:** 역할 부여하기
 
-- **Chapter 5:** Formatting Output & Speaking for Claude
+### 중급
+- **챕터 4:** 데이터와 지시 분리하기
 
-- **Chapter 6:** Precognition (Thinking Step by Step)
+- **챕터 5:** 출력 포맷팅 및 Claude를 위해 말하기
 
-- **Chapter 7:** Using Examples
+- **챕터 6:** 예지력 (단계별 생각하기)
 
-### Advanced
-- **Chapter 8:** Avoiding Hallucinations
+- **챕터 7:** 예제 사용하기
 
-- **Chapter 9:** Building Complex Prompts (Industry Use Cases)
-  - Complex Prompts from Scratch - Chatbot
-  - Complex Prompts for Legal Services
-  - **Exercise:** Complex Prompts for Financial Services
-  - **Exercise:** Complex Prompts for Coding
-  - Congratulations & Next Steps
+### 고급
+- **챕터 8:** 할루시네이션 방지하기
 
-- **Appendix:** Beyond Standard Prompting
-  - Chaining Prompts
-  - Tool Use
-  - Search & Retrieval
+- **챕터 9:** 복잡한 프롬프트 구축 (산업 사용 사례)
+  - 처음부터 복잡한 프롬프트 작성 - 챗봇
+  - 법률 서비스를 위한 복잡한 프롬프트
+  - **연습문제:** 금융 서비스를 위한 복잡한 프롬프트
+  - **연습문제:** 코딩을 위한 복잡한 프롬프트
+  - 축하합니다 & 다음 단계
+
+- **부록:** 표준 프롬프팅을 넘어서
+  - 프롬프트 체이닝
+  - 도구 사용
+  - 검색 & 검색
